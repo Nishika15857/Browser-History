@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Web History System Framework</title>
+    <!-- Use FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Modern Tech Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Advanced Dynamic Background -->
+    <div id="bg-layer"></div>
+    
+    <!-- Navbar -->
+    <nav>
+        <div class="logo"><i class="fa-solid fa-layer-group"></i> StackHist Engine</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#demo">Advanced Demo</a></li>
+            <li><a href="#flow">Flow Diagram</a></li>
+        </ul>
+    </nav>
+
+    <!-- Homepage / Hero -->
+    <section id="home" class="hero">
+        <div class="hero-visuals">
+            <i class="fa-brands fa-chrome floating-icon icon-1"></i>
+            <i class="fa-solid fa-network-wired floating-icon icon-2"></i>
+            <i class="fa-solid fa-arrow-left floating-icon icon-3"></i>
+            <i class="fa-solid fa-microchip floating-icon icon-4"></i>
+        </div>
+        <div class="hero-content">
+            <h1>Smart Browser History System</h1>
+            <h2 class="subtitle">Next-Gen Back & Forward Engine via Stack Data Structures</h2>
+            <p class="tagline">Lightning Fast • Efficient • Zero Delay Navigation Control</p>
+            <div class="hero-buttons">
+                <a href="#demo" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> Launch Terminal UI</a>
+                <a href="#features" class="btn btn-secondary">Explore Features</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title" style="text-align: left;">Architecture Behind the History</h2>
+                    <p>Modern browser history relies intrinsically on an advanced memory structure known as a <strong>Stack</strong>.</p>
+                    <p>By leveraging the <strong>LIFO (Last-In, First-Out)</strong> computing protocol, web browsers instantly orchestrate back and forward paths. When visiting a new page, it is seamlessly pushed onto the real-time tracking stack. Triggering the 'Back' function violently pops the current node off the top, retrieving the immediate ancestor frame in true O(1) time complexity.</p>
+                </div>
+                <div class="about-visual">
+                    <div class="glass-card browser-illustration">
+                        <div class="browser-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="browser-nav">
+                            <i class="fa-solid fa-arrow-left"></i>
+                            <i class="fa-solid fa-arrow-right"></i>
+                            <i class="fa-solid fa-rotate-right"></i>
+                            <div class="url-bar"><i class="fa-solid fa-lock" style="color:#27c93f; font-size: 0.8rem;"></i> https://stack-engine.io</div>
+                        </div>
+                        <div class="browser-content p-4">
+                            <i class="fa-solid fa-cubes tech-spin"></i>
+                            <p style="margin-top:20px; font-weight: 500;">Connection Encrypted.</p>
+                            <p style="color:var(--primary); font-family:monospace;">Stack Frame Active.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">System Operations Core</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-globe"></i></div>
+                    <h3>Visit State (Push)</h3>
+                    <p>Allocate a new URL memory block into the history stack, flushing forward cache.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-arrow-left"></i></div>
+                    <h3>Return State (Pop)</h3>
+                    <p>Pop the active frame and seamlessly drop backward into structural history.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-arrow-right"></i></div>
+                    <h3>Future State (Reverse Pop)</h3>
+                    <p>Retrieve from the auxiliary Forward Stack to reclaim previously abandoned frames.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    <h3>Active Inspection (Peek)</h3>
+                    <p>Instantaneously view the current pointer frame without modifying the stack integrity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Demo UI -->
+    <section id="demo" class="demo-section">
+        <div class="container">
+            <h2 class="section-title">Interactive Environment Engine</h2>
+            
+             <!-- HUD Dashboard -->
+             <div class="stats-dashboard glass-card">
+                <div class="stat-item">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <div class="stat-detail">
+                        <span id="stat-total">0</span>
+                        <small>Total Page Loads</small>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-solid fa-layer-group"></i>
+                    <div class="stat-detail">
+                        <span id="stat-depth">0</span>
+                        <small>RAM Stack Depth</small>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-solid fa-microchip"></i>
+                    <div class="stat-detail">
+                        <span id="stat-ops">O(1)</span>
+                        <small>Op Complexity</small>
+                    </div>
+                </div>
+                <button id="btn-clear" class="btn btn-danger"><i class="fa-solid fa-trash-can"></i> Purge Memory</button>
+            </div>
+
+            <div class="demo-layout">
+                <div class="browser-mockup glass-card">
+                    <div class="browser-controls">
+                        <button id="btn-back" disabled title="Pop Back"><i class="fa-solid fa-arrow-left"></i></button>
+                        <button id="btn-forward" disabled title="Pop Forward"><i class="fa-solid fa-arrow-right"></i></button>
+                        <button id="btn-reload" title="Refresh Node"><i class="fa-solid fa-rotate-right"></i></button>
+                        <button id="btn-bookmark-add" title="Save to Bookmarks"><i class="fa-regular fa-star" id="star-icon"></i></button>
+                    </div>
+                    <div class="search-bar">
+                        <div class="secure-badge"><i class="fa-solid fa-lock"></i></div>
+                        <input type="text" id="url-input" placeholder="Type a destination URL (e.g. github.com)">
+                        <button id="btn-visit">Execute</button>
+                    </div>
+                    <div class="browser-viewport" id="browser-viewport">
+                        <div class="viewport-content" id="viewport-content">
+                            <i class="fa-brands fa-wpexplorer" style="font-size: 4rem; color: var(--primary); margin-bottom:1rem;"></i>
+                            <h3>Environment Ready</h3>
+                            <p>Enter a URL address and execute to initialize the virtual stack memory.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="side-panels">
+                    <div class="stack-visualizer glass-card">
+                        <div class="panel-header">
+                            <h3><i class="fa-solid fa-database"></i> Live Stack</h3>
+                            <span class="pulse-indicator"></span>
+                        </div>
+                        <div class="stack-container" id="stack-container">
+                            <div style="text-align:center; color: var(--text-muted); margin-top:20px; font-size:0.9rem;">[Stack Empty]</div>
+                        </div>
+                    </div>
+                    
+                    <div class="bookmarks-panel glass-card">
+                        <h3><i class="fa-solid fa-bookmark"></i> Directory</h3>
+                        <ul id="bookmarks-list">
+                            <li class="empty-msg">No entries mapped.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Working Flow Section -->
+    <section id="flow" class="flow-section">
+        <div class="container">
+            <h2 class="section-title">Data Routing Visualizer</h2>
+            <div class="flow-diagram glass-card">
+                <div class="flow-step">
+                    <div class="step-icon"><i class="fa-solid fa-globe"></i></div>
+                    <p><strong>Execute Request</strong><br>Push to Stack Data</p>
+                </div>
+                <i class="fa-solid fa-arrow-right-arrow-left flow-arrow"></i>
+                <div class="flow-step">
+                    <div class="step-icon"><i class="fa-solid fa-arrow-left"></i></div>
+                    <p><strong>Reverse Flow</strong><br>Pop Primary Node</p>
+                </div>
+                <i class="fa-solid fa-arrow-right-arrow-left flow-arrow"></i>
+                <div class="flow-step">
+                    <div class="step-icon"><i class="fa-solid fa-arrow-right"></i></div>
+                    <p><strong>Advance Flow</strong><br>Transfer via Forward Node</p>
+                </div>
+            </div>
+            
+            <div class="data-struct-visual">
+                <h3>Underlying Protocol Engine: Double Array</h3>
+                <div class="ds-grid">
+                    <div class="ds-item">
+                        <h4>[0x1] Push() Allocation</h4>
+                        <p>Validates URL payload -> Inserts natively at Index[Top] -> Increments Top Array Pointer.</p>
+                    </div>
+                    <div class="ds-item">
+                        <h4>[0x2] Pop() Deallocation</h4>
+                        <p>Validates Top pointer > 0 -> Returns Index[Top] -> Decrements Pointer and flushes forward caches.</p>
+                    </div>
+                </div>
+                <div class="ds-stack-demo glass-card">
+                    <div class="stack-arrow">Cache Pointer &rarr;</div>
+                    <div class="stack-box">
+                        <div class="stack-element top-el">[Pointer Hash 0x3A]</div>
+                        <div class="stack-element">[Pointer Hash 0x2B]</div>
+                        <div class="stack-element">[Pointer Hash 0x1C]</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <h3>Smart Directory & History Engine</h3>
+                <p>Advanced Computing System UI</p>
+                <div class="tech-stack-footer" style="margin-top: 1rem; color: var(--text-muted);">
+                    <i class="fa-brands fa-html5"></i>
+                    <i class="fa-brands fa-css3-alt"></i>
+                    <i class="fa-brands fa-js"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
